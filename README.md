@@ -7,7 +7,7 @@
 
 <h1 align="center">Hi there👋, I'm Bijay Bhan Kund</h1>
 <h3 align="center">A Passionate Full Stack Developer from India 🇮🇳</h3>
-![Profile views](https://komarev.com/ghpvc/?username=Bijaykund8&label=Profile%20views&color=0e75b6&style=flat)
+[![Profile views](https://komarev.com/ghpvc/?username=Bijaykund8&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/Bijaykund8)
 
 <table>
 <tr>
