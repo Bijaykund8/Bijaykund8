@@ -1,6 +1,5 @@
 <p align="center">
-  <img src=<img width="512" height="185" alt="image" src="https://github.com/user-attachments/assets/0e9a8b50-0f4f-41c5-9198-2f969f3c1af4" />
- />
+  <img src=<<img width="740" height="327" alt="image" src="https://github.com/user-attachments/assets/ffcae2f0-2464-421d-ad78-c6996cfd2f74" />
 </p>
 
 <h1 align="center">Hi there👋, I'm Bijay Bhan Kund</h1>
