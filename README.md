@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[https://raw.githubusercontent.com/yourusername/yourusername/main/banner.png](https://lh4.googleusercontent.com/proxy/JJ-Hs805DpPAcBf8Tm8C05eX4eL2c3uhQw0KRmA20-Vp5v0HbiakKkTiJzGRDLWsear_CP0cVS9fIKGPYCGc5ZZ0GGtuEvze)" />
+  <img src="https://raw.githubusercontent.com/yourusername/yourusername/main/banner.png />
 </p>
 
 <h1 align="center">Hi there👋, I'm Bijay Bhan Kund</h1>
