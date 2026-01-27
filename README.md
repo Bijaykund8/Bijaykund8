@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="[https://raw.githubusercontent.com/yourusername/yourusername/main/banner.png](http://ancoax.com/software-company-in-rourkela-odisa)" />
+</p>
+
+<h1 align="center">Hi there👋, I'm Bijay Bhan Kund</h1>
+<h3 align="center">A Passionate Full Stack Developer from India 🇮🇳</h3>
+
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/_itz_b_zay) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Bijay Kund) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Bijay Kund) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bijaykund121@gmail.com) 
