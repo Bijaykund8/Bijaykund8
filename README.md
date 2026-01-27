@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yourusername/yourusername/main/banner.png />
+  <img src=<img width="512" height="185" alt="image" src="https://github.com/user-attachments/assets/0e9a8b50-0f4f-41c5-9198-2f969f3c1af4" />
+ />
 </p>
 
 <h1 align="center">Hi there👋, I'm Bijay Bhan Kund</h1>
