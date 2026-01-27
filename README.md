@@ -27,8 +27,8 @@
 
 <td width="50%" align="center">
 
-<<img width="518" height="418" alt="image" src="https://github.com/user-attachments/assets/a84e84ca-52bb-43f9-8fd8-6cf8a8cbc48b" />
-/>
+<img width="518" height="418" alt="image" src="https://github.com/user-attachments/assets/a84e84ca-52bb-43f9-8fd8-6cf8a8cbc48b" />
+
 
 </td>
 </tr>
