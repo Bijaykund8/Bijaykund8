@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=<<img width="740" height="327" alt="image" src="https://github.com/user-attachments/assets/ffcae2f0-2464-421d-ad78-c6996cfd2f74" />
+  <img src=<[<img width="740" height="327" alt="image" src="https://github.com/user-attachments/assets/ffcae2f0-2464-421d-ad78-c6996cfd2f74" ](https://img.freepik.com/free-vector/software-developer-typographic-header-idea-programming-coding-system-development-digital-technology-software-developing-company-writing-code-isolated-vector-illustration_613284-1446.jpg?semt=ais_hybrid&w=740&q=80)/>
 </p>
 
 <h1 align="center">Hi there👋, I'm Bijay Bhan Kund</h1>
