@@ -17,7 +17,7 @@
 - 🔭 I’m working on **Pomora** – a Pomodoro-inspired time scheduling and focus management app built using the **MERN Stack**
 - 🌱 I’m currently learning **Advanced JavaScript, React & Cloud Technologies**
 - 🧠 My top projects include:
-   - 💼 [HireHelper](https://github.com/springboardmentor632/hirehelper_team_02)
+   - 💼 [HireHelper](https://github.com/springboardmentor632/hirehelper_team_02/tree/HireHelper)
    - 🌐 [Portfolio](https://github.com/Bijaykund8/Protfolio)
    - 🧮 [Calculator](https://github.com/Bijaykund8/Calculator)
    - ⏳ [Pomora](https://github.com/Bijaykund8/pomora-smart-study-scheduler)
