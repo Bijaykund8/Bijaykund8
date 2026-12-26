@@ -17,11 +17,12 @@
 - 🔭 I’m working on **Pomora** – a Pomodoro-inspired time scheduling and focus management app built using the **MERN Stack**
 - 🌱 I’m currently learning **Advanced JavaScript, React & Cloud Technologies**
 - 🧠 My top projects include:
+   - 🚆 [Train Booking Application](https://github.com/Bijaykund8/TrainBookApplication)
    - 💼 [HireHelper](https://github.com/springboardmentor632/hirehelper_team_02/tree/HireHelper)
    - ⏳ [Pomora](https://github.com/Bijaykund8/pomora-smart-study-scheduler)
    - 🌐 [Portfolio](https://github.com/Bijaykund8/Protfolio)
    - 🧮 [Calculator](https://github.com/Bijaykund8/Calculator)
-- 💬 Ask me about **MERN Stack, Firebase, and Cloudinary**
+- 💬 Ask me about **Java, JDBC, Servlets, JSP, Spring Boot, Hibernate, Oracle SQL, MERN Stack, Firebase, REST APIs, and Data Structures & Algorithms**
 - 📫 Reach me at **bijaykund121@gmail.com**
 - ⚡ Fun fact: I don’t just write code — I build experiences ✨
 
